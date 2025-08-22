@@ -1,4 +1,5 @@
 ## THE AWAKENING
+
 **Keywords:** Awakening, technology, portal, human, sunset, shimmer, starlight, glimmer
 
 The event known as The Awakening marked the moment when advanced technology first entered the world of My Little Pony. This pivotal shift began not in Equestria, but in the parallel human world connected by the enchanted mirror portal.
@@ -13,8 +14,8 @@ Alarmed by Sunset’s revelations and the potential for such technology to disru
 
 The Awakening thus stands as the catalyst for Equestria’s transformation into a world where magic and technology are inextricably linked—and where the shadow of the human world’s mistakes looms ever larger.
 
-
 ## DIARCHY
+
 **Keywords:** Diarchy, Celestia, Luna, tech, SIN, megacorp, government, princess
 
 With the arrival of advanced technology in Equestria, the once-unified rule of Princess Celestia and Princess Luna began to fracture. The sisters found themselves at odds over how to integrate this new power into their world.
@@ -30,11 +31,3 @@ As the diarchy fractured, both sisters withdrew from direct rule and instead fou
 As megacorporations rose in power, exploiting both magic and technology, the authority of the princesses waned. Celestia focused on magical research and guiding those who sought her wisdom, while Luna aligned herself with the emerging technocratic elite, becoming a patron of the new order.
 
 The age of princesses gave way to the age of corporations, with the sisters’ legacy living on in the competing philosophies—and rival corporations—that shaped the new Equestria.
-
-
-## TWILIGHT SPARKLE AND THE FALL OF HARMONY
-**Keywords:** Twilight, Sparkle, Princess, School, Golden, Oak, matrix
-
-In the wake of the Awakening and the collapse of the diarchy, Twilight Sparkle—once the Princess of Friendship and headmistress of the Friendship School—fought desperately to preserve the ideals of harmony. Loyal to Celestia and the old order, she tried to mediate between emerging factions, using the Friendship School as a sanctuary and neutral ground. Despite her tireless efforts, the world’s rapid transformation and the rise of megacorporations rendered her mission impossible. The Friendship School, never officially closed, was quietly abandoned as Twilight walked away, unable to stem the tide of change.
-
-Retreating from public life, Twilight established the Golden Oak as a fortified matrix hub, blending her magical prowess with advanced technology. With Spike as her decker partner, she became a data broker and underground leader, safeguarding knowledge and aiding those who still believed in friendship. Though her dream of harmony failed in the open, Twilight’s legacy endures in the shadows, where she continues to resist the new order and protect the last sparks of hope.
